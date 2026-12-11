@@ -1,6 +1,6 @@
 <!-- SIGNAL_CARD:START -->
 <p align="center">
-  <img src="./assets/signal.svg?v=941e12f45282e527" width="100%" alt="Current public upstream contribution signal" />
+  <img src="./assets/signal.svg?v=7962ad831a79a5b8" width="100%" alt="Current public upstream contribution signal" />
 </p>
 <!-- SIGNAL_CARD:END -->
 
