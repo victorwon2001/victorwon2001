@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title description" data-signature="7962ad831a79a5b8" data-updated="2026-12-12T00:48+09:00">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title description" data-signature="6a83e1ce7fc5c13d" data-updated="2026-12-30T17:40+09:00">
   <title id="title">Upstream signal</title>
-  <desc id="description">172 upstream pull requests, 92 merged, 40 open, across 44 repositories. Updated 12 DEC 2026 · 00:48 KST.</desc>
+  <desc id="description">172 upstream pull requests, 92 merged, 38 open, across 44 repositories. Updated 30 DEC 2026 · 17:40 KST.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a0c10" />
@@ -47,7 +47,7 @@
     <text class="label" x="1" y="188">MERGED</text>
   </g>
   <g transform="translate(516 0)">
-    <text class="value" x="0" y="161">40</text>
+    <text class="value" x="0" y="161">38</text>
     <text class="label" x="1" y="188">OPEN</text>
   </g>
   <g transform="translate(748 0)">
@@ -59,6 +59,6 @@
   <line x1="487" y1="119" x2="487" y2="190" stroke="#242a33" />
   <line x1="719" y1="119" x2="719" y2="190" stroke="#242a33" />
   <line x1="52" y1="215" x2="948" y2="215" stroke="#252b34" />
-  <text class="micro" x="52" y="239">UPDATED · 12 DEC 2026 · 00:48 KST</text>
+  <text class="micro" x="52" y="239">UPDATED · 30 DEC 2026 · 17:40 KST</text>
   <text class="micro" x="948" y="239" text-anchor="end">PUBLIC UPSTREAM</text>
 </svg>
